@@ -63,6 +63,14 @@ be noise.
 - **Keep `index.md` current.** If you add, remove, rename, or repurpose a file,
   update the one-line description for it in `index.md` (and in
   `rules/index.md` / `languages/index.md`) in the same change.
+- **An `index.md` here is a table of contents and nothing else**: a two-to-three
+  line description of the directory and one list line per file and sub-directory,
+  each a single physical line. No `##` sections, tables or code blocks. Prose
+  explaining the directory goes to the page that owns the fact — `README*.md` for
+  the convention, `INSTRUCTIONS*.md` for the install procedure, this file for how
+  the repo is edited — and the index gets a line linking to it. The `.ru.md` twin
+  of an index is listed, the twins of the other files are covered by one line
+  saying each file has one.
 - **`rules/` owns the wording of the convention.** The READMEs describe it for
   humans and `INSTRUCTIONS*` gives the procedure, but the normative text lives in
   `rules/`. When the tag format, the docs layout, the index rules or the search
@@ -71,4 +79,5 @@ be noise.
 - `.claude/rules/` (in an *installing* repo) accepts `description:` and `paths:`
   in front matter; a file with `paths:` is loaded only when a matching file is
   touched. Verified against Claude Code 2.1.251 — the key is `paths:`, not
-  `globs:`, and it takes a list or a comma-separated string.
+  `globs:`, and it takes a list or a comma-separated string with `{a,b}` brace
+  expansion.

@@ -2,27 +2,13 @@
 
 *Languages: **English** · [Русский](index.ru.md) — Parent: [repository index](../index.md)*
 
-Per-language rules for where to place `@tag:<slug>` tokens **in code**. In every
-language a tag can mark four granularities — a **package**, a **file**, a
-**class** (or its equivalent) and a **method/function** — always written as the
-`@tag:<slug>` token inside a comment in the language's syntax, placed immediately
-above the element it marks.
-
-For the overall mechanism and for **documentation** tagging (YAML front matter,
-`index.md`, body tags) see [`INSTRUCTIONS.md`](../INSTRUCTIONS.md) /
-[`INSTRUCTIONS.ru.md`](../INSTRUCTIONS.ru.md) and [`README.md`](../README.md).
-
-These pages are the prose reference. The installable form of the same rules —
-`code-tags-java.md`, `code-tags-python.md`, `code-tags-golang.md`, condensed and
-carrying a `paths:` glob — is in [`rules/`](../rules/index.md). Write a new
-language page here first, then its rule file there.
-
-## Files
+Per-language rules for where the `@tag:<slug>` token goes **in code**: in a comment in that
+language's syntax, immediately above the package, file, class-equivalent or function it marks —
+a language without a page here follows the same idea. These pages are the prose reference, and a
+new language is described here first, then condensed into its rule file in [`rules/`](../rules/index.md).
 
 - [`java.md`](java.md) — tags in Java (`//`, `/* */`, Javadoc; `package-info.java`).
 - [`python.md`](python.md) — tags in Python (`#` comments and docstrings; `__init__.py`).
 - [`golang.md`](golang.md) — tags in Go (`//` doc comments; `doc.go`).
-
-For a language not listed, apply the same idea: the `@tag:<slug>` token in a
-comment (in that language's comment syntax) directly above the package, file,
-class-equivalent or function it marks.
+- [`index.ru.md`](index.ru.md) — this index in Russian; every language page has a `.ru.md` twin as well.
+- Related: the tag format and the four granularities a tag can mark are in [`README.md`](../README.md); documentation tagging is in [`INSTRUCTIONS.md`](../INSTRUCTIONS.md).

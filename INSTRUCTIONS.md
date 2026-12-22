@@ -54,7 +54,14 @@ matter, so it is loaded only when a file of that language is touched.
   installed file name.
 - **A language with no ready file**: write one after the same pattern from
   [`languages/`](languages/index.md), with the right `paths:` glob
-  (`paths: "**/*.ts, **/*.tsx"` — a list or a comma-separated string).
+  (`paths: "**/*.ts, **/*.tsx"` — a list or a comma-separated string, with
+  `{a,b}` brace expansion).
+- **Copy only the files named above**: `rules/index.md` (and its `.ru.md` twin)
+  describes the llm-wiki-tags repository itself, and under `.claude/rules/` it
+  would be loaded as a rule.
+- **Cross-links need no editing**: links inside the rule files already use the
+  installed names (`wiki.md`, `docs-layout.md`, `tags.md`), so they resolve after
+  the copy.
 - **Adapt after copying, not instead of it**: if the repo's docs directory is not
   `docs/`, or a rule genuinely does not fit, edit the installed file and say so in
   your report.
